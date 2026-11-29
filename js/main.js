@@ -109,10 +109,6 @@ if(matchMedia('(hover:hover)').matches)document.addEventListener('pointermove',e
  const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){run(x.target);io.unobserve(x.target)}}),{threshold:.6});
  $$('[data-count]').forEach(e=>{e.textContent=fmt(0,e);io.observe(e)})}
 
-/* ---- countdown ---- */
-const END=new Date('2027-02-25T18:00:00+08:00'),cd=$$('[data-cd]');
-(function c(){const d=Math.max(0,Math.floor((END-Date.now())/1000)),v=[d/86400|0,d%86400/3600|0,d%3600/60|0,d%60];cd.forEach((e,i)=>e.textContent=String(v[i]).padStart(2,'0'));$('#cdl').textContent=d?'Kickoff in':'Hacking is live!';setTimeout(c,1000)})();
-
 /* ---- FAQ accordion (smooth open/close) ---- */
 $$('.faq-q').forEach(q=>q.addEventListener('click',()=>{const i=q.closest('.faq-i'),o=!i.classList.contains('open');i.classList.toggle('open',o);q.setAttribute('aria-expanded',o)}));
 

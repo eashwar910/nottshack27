@@ -29,3 +29,15 @@ const TRACKS = [
   {},
   {}
 ];
+
+// Hackathon timeline, Malaysia time (+08:00). The hero countdown follows these: it counts to kickoff, then to the
+// submission deadline, then to the awards, and changes its wording and colour with each stage.
+// To preview every stage, open the site with ?dev at the end of the URL (e.g. nottshack.com/?dev).
+const TIMELINE = {
+  open:    "2026-11-01T00:00:00+08:00", // registration opened: before kickoff, the Days tile drains from here
+  kickoff: "2027-02-25T18:00:00+08:00", // Day 01: opening ceremony, hacking starts
+  build:   "2027-02-26T00:00:00+08:00", // Day 02 starts
+  submit:  "2027-02-27T09:00:00+08:00", // submissions close; Day 03 (Demo Day) starts. The last hour before is "final hour"
+  awards:  "2027-02-27T17:00:00+08:00", // awards and closing ceremony
+  end:     "2027-02-27T20:00:00+08:00"  // event over
+};
