@@ -16,7 +16,6 @@ const REGISTER_URL = "";
 const SPONSORS = {
   founding: [],
   diamond: [],
-  platinum: [],
   gold: [],
   community: []
 };

@@ -82,7 +82,6 @@ $$('.card:not([data-rv])').forEach(c=>{if(!c.closest('[data-rv]'))c.setAttribute
   /* sponsor tiers */
   crown:{w:15,h:9,L:[{map:['w......w......w','aa....aaa....aa','aa...aaaaa...aa','aaa.aaaaaaa.aaa','aaaaaaaaaaaaaaa','aaaaaaaaaaaaaaa','aaawaaawaaawaaa','aaaaaaaaaaaaaaa','aaaaaaaaaaaaaaa']}]},
   gem:{w:13,h:11,L:[{map:['...wwwwwww...','..waaaaaaaw..','.waaaaaaaaaw.','wwwwwwwwwwwww','.aaaaaaccccc.','..aaaaaccccc.','...aaaaccc...','....aaacc....','.....aacc....','......ac.....','.......c.....']}]},
-  medal:{w:13,h:13,L:[{map:disc(13,'w','a')},{c:'c',pts:[[6,3],[6,4],[4,5],[5,5],[6,5],[7,5],[8,5],[5,6],[6,6],[7,6],[5,7],[6,7],[7,7],[5,8],[7,8]]}]},
   coin:{w:13,h:13,L:[{map:disc(13,'k','y')},{c:'k',pts:[[5,4],[6,4],[7,4],[6,5],[6,6],[6,7],[6,8],[5,9],[6,9],[7,9]]},{c:'l',pts:[[3,4],[3,5],[4,3]]}]},
   net:{w:15,h:13,L:[{c:'c',pts:[...line(7,1,2,11),...line(7,1,12,11),...line(2,11,12,11)]},{c:'w',pts:[...node(7,1),...node(2,11),...node(12,11)]}]}
  };
